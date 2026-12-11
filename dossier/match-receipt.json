@@ -1,0 +1,860 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5",
+  "handoff_bytes": 46401,
+  "handoff_sha256": "c37b6456cb1e356caa7b72174547a5d06728dc474e37f948796b2b45c235c4ec",
+  "checked_at": "2026-11-30T10:34:55.443719+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-84-dispatch\\RT-RELEASE-dag-input.json",
+      "bytes": 216914,
+      "sha256": "23dec3b36c9010a3f0a206fb8c5072e4709896dc3d1966b60a9ae5e2a6a907c8",
+      "claimed": "23dec3b36c9010a3f0a206fb8c5072e4709896dc3d1966b60a9ae5e2a6a907c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\element.q42",
+      "bytes": 134282,
+      "sha256": "18b2cc4f2371cf95e677a6b6c4543888cc643383aaa20ac338c0badcdd4a2523",
+      "claimed": "18b2cc4f2371cf95e677a6b6c4543888cc643383aaa20ac338c0badcdd4a2523"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\authoring\\field-0.vibe",
+      "bytes": 155513,
+      "sha256": "bb84e9bfa2e0612de73a53ba89f12fb886c48aa16b0983910a30d318dba8831d",
+      "claimed": "bb84e9bfa2e0612de73a53ba89f12fb886c48aa16b0983910a30d318dba8831d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\authoring\\field-1.vibe",
+      "bytes": 19392,
+      "sha256": "5062df30717a20796c122582d8ebef2e6345a7a7b64c6ea73dde8c2bd32d36e0",
+      "claimed": "5062df30717a20796c122582d8ebef2e6345a7a7b64c6ea73dde8c2bd32d36e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\authoring\\final-index-cuts.vibe",
+      "bytes": 630,
+      "sha256": "0b464dc514e51160bbe5faf0c732f09199aaa2262074d105732c411721c1a020",
+      "claimed": "0b464dc514e51160bbe5faf0c732f09199aaa2262074d105732c411721c1a020"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\authoring\\geometry.vibe",
+      "bytes": 152019,
+      "sha256": "72dbee1b7d1aace070de6c4e9ebd763e2086cd20478e01a7411dea9cb070aa56",
+      "claimed": "72dbee1b7d1aace070de6c4e9ebd763e2086cd20478e01a7411dea9cb070aa56"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\authoring\\historical-bronchial-profile.vibe",
+      "bytes": 19279,
+      "sha256": "8203b0f67aff709e6983ff63a6fd22f865a3d193b4159ff74de06fd25af6d99e",
+      "claimed": "8203b0f67aff709e6983ff63a6fd22f865a3d193b4159ff74de06fd25af6d99e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\authoring\\native-harmonic-fit.vibe",
+      "bytes": 151134,
+      "sha256": "f9a251c2ff5752fbfdedeab613f919b48de5c890318c1817285415530054556c",
+      "claimed": "f9a251c2ff5752fbfdedeab613f919b48de5c890318c1817285415530054556c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\authoring\\native-input-controls.vibe",
+      "bytes": 4321,
+      "sha256": "2d0189649b5dfbed7041d7a952c41d4fb21ff820be500a6ffa826d974f5adf3e",
+      "claimed": "2d0189649b5dfbed7041d7a952c41d4fb21ff820be500a6ffa826d974f5adf3e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\controls\\axial-picking-aperture-gate.10d",
+      "bytes": 36224,
+      "sha256": "57c0febfdd870d4cc5db727130d4767654d7180fb676e07c73c0c43a33c465eb",
+      "claimed": "57c0febfdd870d4cc5db727130d4767654d7180fb676e07c73c0c43a33c465eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\controls\\coronal-runtime-lod-gate.10d",
+      "bytes": 14336,
+      "sha256": "b315f2c965e31b81d43e0602492d7c01d0bd091518405acb5fb7e6f1cb472aad",
+      "claimed": "b315f2c965e31b81d43e0602492d7c01d0bd091518405acb5fb7e6f1cb472aad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\controls\\sagittal-streaming-budget-gate.10d",
+      "bytes": 36224,
+      "sha256": "4b585430898db5eae41a93922fcf3e7d2a50f3faf672caacf590e779f134a9bd",
+      "claimed": "4b585430898db5eae41a93922fcf3e7d2a50f3faf672caacf590e779f134a9bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\element.n3",
+      "bytes": 281683,
+      "sha256": "a561c156712595863f4bcaa960556fee04eada409b627e101150014c859975ed",
+      "claimed": "a561c156712595863f4bcaa960556fee04eada409b627e101150014c859975ed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\element.q42",
+      "bytes": 134282,
+      "sha256": "18b2cc4f2371cf95e677a6b6c4543888cc643383aaa20ac338c0badcdd4a2523",
+      "claimed": "18b2cc4f2371cf95e677a6b6c4543888cc643383aaa20ac338c0badcdd4a2523"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\element.shacl.ttl",
+      "bytes": 877,
+      "sha256": "3d01779b863dd57a5ca0a4c4a7b17d8f00681300f687efb67a0670e527cc3788",
+      "claimed": "3d01779b863dd57a5ca0a4c4a7b17d8f00681300f687efb67a0670e527cc3788"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\element.shex",
+      "bytes": 206,
+      "sha256": "b22583bfad5f2ff73fd2ff258429f43e8df85a28b6bff2e878979fc2bda6e77d",
+      "claimed": "b22583bfad5f2ff73fd2ff258429f43e8df85a28b6bff2e878979fc2bda6e77d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\harmonic\\bronchial.10d",
+      "bytes": 25024,
+      "sha256": "9f063456ec493477b772477976d7109506d7c093a4989c4c298a174527b54d41",
+      "claimed": "9f063456ec493477b772477976d7109506d7c093a4989c4c298a174527b54d41"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\harmonic\\venous.10d",
+      "bytes": 63616,
+      "sha256": "f91dcfc923cd6d59a0b0c5347da47ed455ecd682811c06edf7d66d3d1a4ab830",
+      "claimed": "f91dcfc923cd6d59a0b0c5347da47ed455ecd682811c06edf7d66d3d1a4ab830"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\diegetic-consumed_by_id.txt",
+      "bytes": 24,
+      "sha256": "97f8604995ad07db015afc7562879352418656c9caf5cb96c4e3ac5806b16c4f",
+      "claimed": "97f8604995ad07db015afc7562879352418656c9caf5cb96c4e3ac5806b16c4f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\diegetic-dispatched_action.txt",
+      "bytes": 19,
+      "sha256": "92f5f9706d52f6271f5aa98f60e6ed4b33b47348c86498fe4cca621ea1197c24",
+      "claimed": "92f5f9706d52f6271f5aa98f60e6ed4b33b47348c86498fe4cca621ea1197c24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\diegetic-propagates.txt",
+      "bytes": 3,
+      "sha256": "8a798890fe93817163b10b5f7bd2ca4d25d84c52739a645a889c173eee7d9d3d",
+      "claimed": "8a798890fe93817163b10b5f7bd2ca4d25d84c52739a645a889c173eee7d9d3d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\enter-consumed_by_id.txt",
+      "bytes": 26,
+      "sha256": "fb16c3e4a9960f33af7f9a1f47d2db449496aa3f8168e95e9e5521717c02c0ba",
+      "claimed": "fb16c3e4a9960f33af7f9a1f47d2db449496aa3f8168e95e9e5521717c02c0ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\enter-dispatched_action.txt",
+      "bytes": 21,
+      "sha256": "6c8056b8a898c03bef8c7d81054a6b70717fa8db4e8620d82b9a0542e9b905d4",
+      "claimed": "6c8056b8a898c03bef8c7d81054a6b70717fa8db4e8620d82b9a0542e9b905d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\enter-propagates.txt",
+      "bytes": 2,
+      "sha256": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+      "claimed": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\escape-consumed_by_id.txt",
+      "bytes": 23,
+      "sha256": "97d61e87543a0e2f181a2b5f39ccbaf79da7c32aa23d16f0ba0d3b6889a39ae5",
+      "claimed": "97d61e87543a0e2f181a2b5f39ccbaf79da7c32aa23d16f0ba0d3b6889a39ae5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\escape-dispatched_action.txt",
+      "bytes": 6,
+      "sha256": "037c968467aa3fd7c059c7d0b57e3460aa332f30db816efcd98943724a1d8db0",
+      "claimed": "037c968467aa3fd7c059c7d0b57e3460aa332f30db816efcd98943724a1d8db0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\escape-propagates.txt",
+      "bytes": 2,
+      "sha256": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+      "claimed": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\gamepad-consumed_by_id.txt",
+      "bytes": 26,
+      "sha256": "fb16c3e4a9960f33af7f9a1f47d2db449496aa3f8168e95e9e5521717c02c0ba",
+      "claimed": "fb16c3e4a9960f33af7f9a1f47d2db449496aa3f8168e95e9e5521717c02c0ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\gamepad-dispatched_action.txt",
+      "bytes": 14,
+      "sha256": "369ce15c9259909ccdf89cdc0b854f4b12d007e236a0ed70b1becbc31f3fb949",
+      "claimed": "369ce15c9259909ccdf89cdc0b854f4b12d007e236a0ed70b1becbc31f3fb949"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\gamepad-propagates.txt",
+      "bytes": 2,
+      "sha256": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+      "claimed": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\hud-stop-consumed_by_id.txt",
+      "bytes": 15,
+      "sha256": "168a222c30d05a299fac88a3dcf9dc89373826c9a3e8e9975d901f3266d5821f",
+      "claimed": "168a222c30d05a299fac88a3dcf9dc89373826c9a3e8e9975d901f3266d5821f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\hud-stop-dispatched_action.txt",
+      "bytes": 37,
+      "sha256": "7488752e41d6f1964bcbcc4503d3b095c7ffd948c34b52a99b40d941c2094570",
+      "claimed": "7488752e41d6f1964bcbcc4503d3b095c7ffd948c34b52a99b40d941c2094570"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\hud-stop-propagates.txt",
+      "bytes": 2,
+      "sha256": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+      "claimed": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\shift-tab-consumed_by_id.txt",
+      "bytes": 26,
+      "sha256": "fb16c3e4a9960f33af7f9a1f47d2db449496aa3f8168e95e9e5521717c02c0ba",
+      "claimed": "fb16c3e4a9960f33af7f9a1f47d2db449496aa3f8168e95e9e5521717c02c0ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\shift-tab-dispatched_action.txt",
+      "bytes": 18,
+      "sha256": "541b7a1c3628141970f9853b2e7cce8c7d46aed55472d640cc380962ffe0a296",
+      "claimed": "541b7a1c3628141970f9853b2e7cce8c7d46aed55472d640cc380962ffe0a296"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\shift-tab-propagates.txt",
+      "bytes": 2,
+      "sha256": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+      "claimed": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\space-consumed_by_id.txt",
+      "bytes": 26,
+      "sha256": "fb16c3e4a9960f33af7f9a1f47d2db449496aa3f8168e95e9e5521717c02c0ba",
+      "claimed": "fb16c3e4a9960f33af7f9a1f47d2db449496aa3f8168e95e9e5521717c02c0ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\space-dispatched_action.txt",
+      "bytes": 21,
+      "sha256": "6c8056b8a898c03bef8c7d81054a6b70717fa8db4e8620d82b9a0542e9b905d4",
+      "claimed": "6c8056b8a898c03bef8c7d81054a6b70717fa8db4e8620d82b9a0542e9b905d4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\space-propagates.txt",
+      "bytes": 2,
+      "sha256": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+      "claimed": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\tab-consumed_by_id.txt",
+      "bytes": 26,
+      "sha256": "fb16c3e4a9960f33af7f9a1f47d2db449496aa3f8168e95e9e5521717c02c0ba",
+      "claimed": "fb16c3e4a9960f33af7f9a1f47d2db449496aa3f8168e95e9e5521717c02c0ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\tab-dispatched_action.txt",
+      "bytes": 14,
+      "sha256": "e0036a6e3aa668c0875dfcb1768f657877442b68752665ccd49ff667cdff4cb4",
+      "claimed": "e0036a6e3aa668c0875dfcb1768f657877442b68752665ccd49ff667cdff4cb4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\tab-propagates.txt",
+      "bytes": 2,
+      "sha256": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+      "claimed": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\toggle-consumed_by_id.txt",
+      "bytes": 26,
+      "sha256": "fb16c3e4a9960f33af7f9a1f47d2db449496aa3f8168e95e9e5521717c02c0ba",
+      "claimed": "fb16c3e4a9960f33af7f9a1f47d2db449496aa3f8168e95e9e5521717c02c0ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\toggle-dispatched_action.txt",
+      "bytes": 23,
+      "sha256": "960c0fbd157deb126feb56064232e1d87573b3b7cc9ac7c180a7f8ccac02cb0a",
+      "claimed": "960c0fbd157deb126feb56064232e1d87573b3b7cc9ac7c180a7f8ccac02cb0a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\input\\toggle-propagates.txt",
+      "bytes": 2,
+      "sha256": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+      "claimed": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\manifest.q42.yaml",
+      "bytes": 1211,
+      "sha256": "ae9d9f8481a577a04dd3e8a4193c7f5365d0b9df78b8e08b0c88a19173757dd1",
+      "claimed": "ae9d9f8481a577a04dd3e8a4193c7f5365d0b9df78b8e08b0c88a19173757dd1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\partonomy-rules.n3",
+      "bytes": 385,
+      "sha256": "3a3ffa7019f625d82dfd136386b1481b35f3b4ab82c110811b9b756434d8c878",
+      "claimed": "3a3ffa7019f625d82dfd136386b1481b35f3b4ab82c110811b9b756434d8c878"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\qualification\\author.py",
+      "bytes": 6680,
+      "sha256": "977b29df23b43b72ff471606c9320ea47b8901c49693aece7db289af7923e1a3",
+      "claimed": "977b29df23b43b72ff471606c9320ea47b8901c49693aece7db289af7923e1a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\qualification\\complete.py",
+      "bytes": 10838,
+      "sha256": "9cb38c68886a1cd91afb6705c0dc12013273f401b403462d5a7011a575cd667b",
+      "claimed": "9cb38c68886a1cd91afb6705c0dc12013273f401b403462d5a7011a575cd667b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\qualification\\dag-input.json",
+      "bytes": 216914,
+      "sha256": "23dec3b36c9010a3f0a206fb8c5072e4709896dc3d1966b60a9ae5e2a6a907c8",
+      "claimed": "23dec3b36c9010a3f0a206fb8c5072e4709896dc3d1966b60a9ae5e2a6a907c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\qualification\\historical-budget.json",
+      "bytes": 38534,
+      "sha256": "a982da8fe73cc3f369cd4452f1e500ee9ffd787d62bf182db1e3a98fe87cc6de",
+      "claimed": "a982da8fe73cc3f369cd4452f1e500ee9ffd787d62bf182db1e3a98fe87cc6de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\qualification\\historical-runtime-index.n3",
+      "bytes": 71078,
+      "sha256": "bd7bcab4546b10d7f7f3b18fd7260bbad90a0f0e8962d0d305bddf034ee20f4c",
+      "claimed": "bd7bcab4546b10d7f7f3b18fd7260bbad90a0f0e8962d0d305bddf034ee20f4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\qualification\\historical-runtime-index.q42",
+      "bytes": 46659,
+      "sha256": "58a1611b4ef9ffcc3ced66d148695d7f394e359d44c23958ce06856d3541eee1",
+      "claimed": "58a1611b4ef9ffcc3ced66d148695d7f394e359d44c23958ce06856d3541eee1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\qualification\\index-commitment-proof.json",
+      "bytes": 1144,
+      "sha256": "87d5a59a4ad1c0eb692cbbaf5d133d41e63b857782aa182bb6c51a7675c5dd6a",
+      "claimed": "87d5a59a4ad1c0eb692cbbaf5d133d41e63b857782aa182bb6c51a7675c5dd6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\qualification\\index_commit.py",
+      "bytes": 3918,
+      "sha256": "d01befb450cff1a929a024f357adf8b886816f0e8293e0eff22084b7c34d6021",
+      "claimed": "d01befb450cff1a929a024f357adf8b886816f0e8293e0eff22084b7c34d6021"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\qualification\\lod.py",
+      "bytes": 3500,
+      "sha256": "302d4d094d0f1729164eafa567be5d74dbef7626d146e195045bfb3f66676847",
+      "claimed": "302d4d094d0f1729164eafa567be5d74dbef7626d146e195045bfb3f66676847"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\qualification\\native-input.json",
+      "bytes": 2983,
+      "sha256": "f42b584d4eb8721e9f843d9b4a92127692a43507ac18d146bd0982e74df88ee3",
+      "claimed": "f42b584d4eb8721e9f843d9b4a92127692a43507ac18d146bd0982e74df88ee3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\qualification\\native_cap_audit.py",
+      "bytes": 12329,
+      "sha256": "a4ea743719c57b42ddeb833a0cf4a70f9ba4799d60243457cb6e3995fd34af26",
+      "claimed": "a4ea743719c57b42ddeb833a0cf4a70f9ba4799d60243457cb6e3995fd34af26"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\qualification\\precommit.py",
+      "bytes": 1461,
+      "sha256": "3b66a8c67208e78de38fa6604bb8a5e4162d4aace6ac1d43b7f1a6f0eeb933f6",
+      "claimed": "3b66a8c67208e78de38fa6604bb8a5e4162d4aace6ac1d43b7f1a6f0eeb933f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\qualification\\qualification.py",
+      "bytes": 8110,
+      "sha256": "dba0878439f83260f62cdf9b9165e8d122a541d02fdba27ca1bb8547e8811f68",
+      "claimed": "dba0878439f83260f62cdf9b9165e8d122a541d02fdba27ca1bb8547e8811f68"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\qualification\\semantics.py",
+      "bytes": 10073,
+      "sha256": "d95d64b2718f052d31b76ac413b3a39d433834e4ac9d021f8d4b4999056cce7c",
+      "claimed": "d95d64b2718f052d31b76ac413b3a39d433834e4ac9d021f8d4b4999056cce7c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\qualification\\visitor.py",
+      "bytes": 8686,
+      "sha256": "1b5f2c4f7dfb934e91e48c5f9418fc833b25aad1a97197d163ade22394711add",
+      "claimed": "1b5f2c4f7dfb934e91e48c5f9418fc833b25aad1a97197d163ade22394711add"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.10d",
+      "bytes": 326208,
+      "sha256": "bb3c84ded90cf9dc5c2050935fbbf2876837ea97e51acc3c5a95993f39396dea",
+      "claimed": "bb3c84ded90cf9dc5c2050935fbbf2876837ea97e51acc3c5a95993f39396dea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.q42",
+      "bytes": 134282,
+      "sha256": "8a62287576f443d384473bd38ddc7ca06fb2aaeb3f7f336df0c9f86fda53cc06",
+      "claimed": "8a62287576f443d384473bd38ddc7ca06fb2aaeb3f7f336df0c9f86fda53cc06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.sdfb",
+      "bytes": 115264,
+      "sha256": "e8cc26aaf03d1efdc5ae0bbdf10eb7fac3114464381bfac75c2a9fc160239c74",
+      "claimed": "e8cc26aaf03d1efdc5ae0bbdf10eb7fac3114464381bfac75c2a9fc160239c74"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\rights\\authorship.n3",
+      "bytes": 1201,
+      "sha256": "459335428e880035841f2ab485f8a131e6434d92ab562fdb387eb33b3d316ed6",
+      "claimed": "459335428e880035841f2ab485f8a131e6434d92ab562fdb387eb33b3d316ed6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\runtime-qualification-bronchial-lumen.10d",
+      "bytes": 241088,
+      "sha256": "00a7a5eeb6d3b526de866d28a291fe66f94c37577e0cfc0a6df75f9e02c7d9c8",
+      "claimed": "00a7a5eeb6d3b526de866d28a291fe66f94c37577e0cfc0a6df75f9e02c7d9c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\runtime-qualification-bronchial-lumen.sdfb",
+      "bytes": 221248,
+      "sha256": "1f811736480d43944604f79efb4c80ca25f942d9ce8f4d38772ad7cafbf4beaa",
+      "claimed": "1f811736480d43944604f79efb4c80ca25f942d9ce8f4d38772ad7cafbf4beaa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\sections\\axial-picking-aperture-gate.json",
+      "bytes": 1252,
+      "sha256": "3a46179ea0925fbc103563de6e48154367379696b6046a15c7657f2754d50d9b",
+      "claimed": "3a46179ea0925fbc103563de6e48154367379696b6046a15c7657f2754d50d9b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\sections\\coronal-runtime-lod-gate.json",
+      "bytes": 1276,
+      "sha256": "0ac41cefa971b50355d922481812bd6526666933c7dc332216902076e15a09b0",
+      "claimed": "0ac41cefa971b50355d922481812bd6526666933c7dc332216902076e15a09b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\sections\\sagittal-streaming-budget-gate.json",
+      "bytes": 1254,
+      "sha256": "5f26eb890c7b2ff1633e87cf16b8067755874ed3d5e1906a7dbe54162e6c9c27",
+      "claimed": "5f26eb890c7b2ff1633e87cf16b8067755874ed3d5e1906a7dbe54162e6c9c27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\semantic-parity.json",
+      "bytes": 67804,
+      "sha256": "5a7745fc98e5c46bbf3b1a329a0adf5249725b5465bd103780918959ca91c452",
+      "claimed": "5a7745fc98e5c46bbf3b1a329a0adf5249725b5465bd103780918959ca91c452"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\source-register.json",
+      "bytes": 5698,
+      "sha256": "0fcf9ca3462d1a0fb57430a8773a69c45f15128dd9dfa4db52d53aeca9ae9d71",
+      "claimed": "0fcf9ca3462d1a0fb57430a8773a69c45f15128dd9dfa4db52d53aeca9ae9d71"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\species.md",
+      "bytes": 1390,
+      "sha256": "87fcc7600c68261e4e2f53dbeecf227e54e1962f33d77714633147f920dc6baa",
+      "claimed": "87fcc7600c68261e4e2f53dbeecf227e54e1962f33d77714633147f920dc6baa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\specimens\\bronchial.10d",
+      "bytes": 19264,
+      "sha256": "58b2fc6d6dfcce34168a5e9959a0d835d44417cbbb8ed7a848777093783865c8",
+      "claimed": "58b2fc6d6dfcce34168a5e9959a0d835d44417cbbb8ed7a848777093783865c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\export\\specimens\\venous.10d",
+      "bytes": 57856,
+      "sha256": "9c321d68369f8bd185c24a5fa57abdb2dcaf1a163b7bbcfc72551540cecc7488",
+      "claimed": "9c321d68369f8bd185c24a5fa57abdb2dcaf1a163b7bbcfc72551540cecc7488"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\geometry-qualification.json",
+      "bytes": 27176,
+      "sha256": "c84086fd43554d242096553db40bd6fff7a8f4df08a9f14469f702fd9d9588e9",
+      "claimed": "c84086fd43554d242096553db40bd6fff7a8f4df08a9f14469f702fd9d9588e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\hmc-member-evidence.json",
+      "bytes": 8773,
+      "sha256": "3d17500051d8a879d0d0396eb2516cf6decd01dad9d40af92bb9ec6c624d1571",
+      "claimed": "3d17500051d8a879d0d0396eb2516cf6decd01dad9d40af92bb9ec6c624d1571"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\lod-qualification.json",
+      "bytes": 5263,
+      "sha256": "d6aab50a45c28707e1f88660d36ea6f80d0822f514ff50096544eeb70eb931cb",
+      "claimed": "d6aab50a45c28707e1f88660d36ea6f80d0822f514ff50096544eeb70eb931cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\model-validation.json",
+      "bytes": 7687,
+      "sha256": "56190320ebe248e7e5b5cfde56ff76a90817c2a33e82e6f9d08a49399262af86",
+      "claimed": "56190320ebe248e7e5b5cfde56ff76a90817c2a33e82e6f9d08a49399262af86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\parameter-ledger.json",
+      "bytes": 3577,
+      "sha256": "1e1cde62c864aa8ad56426e38924f747e991f8dc5ca5ef39e8e34fd0712813f8",
+      "claimed": "1e1cde62c864aa8ad56426e38924f747e991f8dc5ca5ef39e8e34fd0712813f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 226086,
+      "sha256": "2c910713c74e60ab12178ab0c6c960561a93291b1edd4f791c0832f0f5006839",
+      "claimed": "2c910713c74e60ab12178ab0c6c960561a93291b1edd4f791c0832f0f5006839"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\preview\\review-receipt.json",
+      "bytes": 4009,
+      "sha256": "85e47f26d327b4d5f676c093633172b1c34ef231c838fd5bc714bc7003ecc563",
+      "claimed": "85e47f26d327b4d5f676c093633172b1c34ef231c838fd5bc714bc7003ecc563"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 161944,
+      "sha256": "aab6717e4ac42e26a1a4c4074e3b062c993341f6a1c1770673a8f80bc4155bff",
+      "claimed": "aab6717e4ac42e26a1a4c4074e3b062c993341f6a1c1770673a8f80bc4155bff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 218995,
+      "sha256": "83fe0ef97c0a616beebf59d44e2778af269b26500f66a38f0552d6a1b52dfc79",
+      "claimed": "83fe0ef97c0a616beebf59d44e2778af269b26500f66a38f0552d6a1b52dfc79"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\qualified-runtime-bytes\\inventory-and-budget.json",
+      "bytes": 38534,
+      "sha256": "7832ae8a45e309c9749ba698efbae9ccd1b1a75d80b58da4360161472a4d65e4",
+      "claimed": "7832ae8a45e309c9749ba698efbae9ccd1b1a75d80b58da4360161472a4d65e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.hmc",
+      "bytes": 6152347,
+      "sha256": "1b417fa43a03f71453a4abb0154973e59599cc6045c63d7c28abb454f875efef",
+      "claimed": "1b417fa43a03f71453a4abb0154973e59599cc6045c63d7c28abb454f875efef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.q42",
+      "bytes": 134282,
+      "sha256": "8a62287576f443d384473bd38ddc7ca06fb2aaeb3f7f336df0c9f86fda53cc06",
+      "claimed": "8a62287576f443d384473bd38ddc7ca06fb2aaeb3f7f336df0c9f86fda53cc06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\repack.vibe",
+      "bytes": 5443,
+      "sha256": "913e1c771bdd0bf9e15ccc88cc635b97ecbfc45355ed94464a93337c62070b93",
+      "claimed": "913e1c771bdd0bf9e15ccc88cc635b97ecbfc45355ed94464a93337c62070b93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\semantic-parity.json",
+      "bytes": 67804,
+      "sha256": "5a7745fc98e5c46bbf3b1a329a0adf5249725b5465bd103780918959ca91c452",
+      "claimed": "5a7745fc98e5c46bbf3b1a329a0adf5249725b5465bd103780918959ca91c452"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\source-register.json",
+      "bytes": 5698,
+      "sha256": "0fcf9ca3462d1a0fb57430a8773a69c45f15128dd9dfa4db52d53aeca9ae9d71",
+      "claimed": "0fcf9ca3462d1a0fb57430a8773a69c45f15128dd9dfa4db52d53aeca9ae9d71"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\source.vibe",
+      "bytes": 155513,
+      "sha256": "bb84e9bfa2e0612de73a53ba89f12fb886c48aa16b0983910a30d318dba8831d",
+      "claimed": "bb84e9bfa2e0612de73a53ba89f12fb886c48aa16b0983910a30d318dba8831d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\strict\\r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.hmc",
+      "bytes": 6152347,
+      "sha256": "1b417fa43a03f71453a4abb0154973e59599cc6045c63d7c28abb454f875efef",
+      "claimed": "1b417fa43a03f71453a4abb0154973e59599cc6045c63d7c28abb454f875efef"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\supplementary\\axial-picking-aperture-gate\\front-view-assumed.png",
+      "bytes": 273479,
+      "sha256": "99eebef352155a8ee0207f3b3648cdb65a95c5491af5d218a1dea506596c188d",
+      "claimed": "99eebef352155a8ee0207f3b3648cdb65a95c5491af5d218a1dea506596c188d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\supplementary\\axial-picking-aperture-gate\\review-receipt.json",
+      "bytes": 3768,
+      "sha256": "acc53128fdc5c227d753c80625f1318a78eb8587cea819644052c02ddd7cb6b8",
+      "claimed": "acc53128fdc5c227d753c80625f1318a78eb8587cea819644052c02ddd7cb6b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\supplementary\\axial-picking-aperture-gate\\side-view-assumed.png",
+      "bytes": 112104,
+      "sha256": "f35f720e918b5d259af187a24933ca02b03654c10d23658cbe5af97a058a7015",
+      "claimed": "f35f720e918b5d259af187a24933ca02b03654c10d23658cbe5af97a058a7015"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\supplementary\\axial-picking-aperture-gate\\three-quarter-view-assumed.png",
+      "bytes": 209324,
+      "sha256": "0799790354d36c691f695bb103ada0cac8208b56a8598b51c85200b182ee33eb",
+      "claimed": "0799790354d36c691f695bb103ada0cac8208b56a8598b51c85200b182ee33eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\supplementary\\coronal-runtime-lod-gate\\front-view-assumed.png",
+      "bytes": 161297,
+      "sha256": "aa9f9de4be9708b0918f7ab7bbf3dc85ad91c59fd93c1363cc999e5b0b2ac863",
+      "claimed": "aa9f9de4be9708b0918f7ab7bbf3dc85ad91c59fd93c1363cc999e5b0b2ac863"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\supplementary\\coronal-runtime-lod-gate\\review-receipt.json",
+      "bytes": 3776,
+      "sha256": "56c1d096bbe6503848f0a34b1a3754f2a4a8551c7d411a30f7c0ba60fbf05dbc",
+      "claimed": "56c1d096bbe6503848f0a34b1a3754f2a4a8551c7d411a30f7c0ba60fbf05dbc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\supplementary\\coronal-runtime-lod-gate\\side-view-assumed.png",
+      "bytes": 175740,
+      "sha256": "37f158e8b1726448a37d59e03a11fe9591719314e25b63c932936e0ad78525c2",
+      "claimed": "37f158e8b1726448a37d59e03a11fe9591719314e25b63c932936e0ad78525c2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\supplementary\\coronal-runtime-lod-gate\\three-quarter-view-assumed.png",
+      "bytes": 201905,
+      "sha256": "db3f0e264c7a0059daf87345b84bfda6f346cad43abc50720fec53632448805b",
+      "claimed": "db3f0e264c7a0059daf87345b84bfda6f346cad43abc50720fec53632448805b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\supplementary\\sagittal-streaming-budget-gate\\front-view-assumed.png",
+      "bytes": 288465,
+      "sha256": "736e3a7591dbbfb864ea5342872af24c2fea6e4b4c6deab9cd2abb2c51e20db0",
+      "claimed": "736e3a7591dbbfb864ea5342872af24c2fea6e4b4c6deab9cd2abb2c51e20db0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\supplementary\\sagittal-streaming-budget-gate\\review-receipt.json",
+      "bytes": 3771,
+      "sha256": "2774819bd847201dfed245659ff27ba03779a93927108cae5f7f66fe42237958",
+      "claimed": "2774819bd847201dfed245659ff27ba03779a93927108cae5f7f66fe42237958"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\supplementary\\sagittal-streaming-budget-gate\\side-view-assumed.png",
+      "bytes": 202204,
+      "sha256": "0c5435c0717a4f348e81bf4bbfc09d501800862ef4d423b0e1b9cf87adf2a832",
+      "claimed": "0c5435c0717a4f348e81bf4bbfc09d501800862ef4d423b0e1b9cf87adf2a832"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\supplementary\\sagittal-streaming-budget-gate\\three-quarter-view-assumed.png",
+      "bytes": 290140,
+      "sha256": "723d2a953e9e4c71102ef27e409c6a1ff3b297e84e7a83856d88fd890df0d375",
+      "claimed": "723d2a953e9e4c71102ef27e409c6a1ff3b297e84e7a83856d88fd890df0d375"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\verify-native.json",
+      "bytes": 4692,
+      "sha256": "99a2994c82e005eba69b947080ce67e5929187562a527076095db7ab9158935b",
+      "claimed": "99a2994c82e005eba69b947080ce67e5929187562a527076095db7ab9158935b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\visitor-accessibility-qualification.json",
+      "bytes": 7507,
+      "sha256": "48d1f3356a3d5a46af0f6d523d3076fbbacbc67c2430e707f8b94522c20e17e6",
+      "claimed": "48d1f3356a3d5a46af0f6d523d3076fbbacbc67c2430e707f8b94522c20e17e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\visitor-controls.html",
+      "bytes": 2232,
+      "sha256": "fa875124367a9094f97deca9f511fbdd3065927b712c4f621d3fc12331b3ee10",
+      "claimed": "fa875124367a9094f97deca9f511fbdd3065927b712c4f621d3fc12331b3ee10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\handoff.py",
+      "bytes": 5076,
+      "sha256": "c4d00c1551e8eb2d01c6c4593eff1a48d663dddc7e5b3e2d3c34b35a755c3a9d",
+      "claimed": "c4d00c1551e8eb2d01c6c4593eff1a48d663dddc7e5b3e2d3c34b35a755c3a9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\final-index\\index-commitment-proof.json",
+      "bytes": 1144,
+      "sha256": "87d5a59a4ad1c0eb692cbbaf5d133d41e63b857782aa182bb6c51a7675c5dd6a",
+      "claimed": "87d5a59a4ad1c0eb692cbbaf5d133d41e63b857782aa182bb6c51a7675c5dd6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-component-precommit.json",
+      "bytes": 1411,
+      "sha256": "67f7d90473df9387da7e108d9e7d873e50d4a8e72ee76b0d7be49762171bc0ab",
+      "claimed": "67f7d90473df9387da7e108d9e7d873e50d4a8e72ee76b0d7be49762171bc0ab"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\qualification\\inventory-and-budget.json",
+      "bytes": 38534,
+      "sha256": "a982da8fe73cc3f369cd4452f1e500ee9ffd787d62bf182db1e3a98fe87cc6de",
+      "claimed": "a982da8fe73cc3f369cd4452f1e500ee9ffd787d62bf182db1e3a98fe87cc6de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\qualification\\native-input-v2.json",
+      "bytes": 2983,
+      "sha256": "f42b584d4eb8721e9f843d9b4a92127692a43507ac18d146bd0982e74df88ee3",
+      "claimed": "f42b584d4eb8721e9f843d9b4a92127692a43507ac18d146bd0982e74df88ee3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\selection.json",
+      "bytes": 8450,
+      "sha256": "95d25805020a6496cac7fb2f7ae0132d4ac6e4fabbc342e6c01fac579031fa80",
+      "claimed": "95d25805020a6496cac7fb2f7ae0132d4ac6e4fabbc342e6c01fac579031fa80"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\field-0\\source-leaf.hmc",
+      "bytes": 570021,
+      "sha256": "a4ee48669d6f4f6670d05cf2b386033d58a6a0aa7fa8625f8bc1c86702f4adeb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\field-1\\source-leaf.hmc",
+      "bytes": 523312,
+      "sha256": "f7244e0a3c03823e56e657faf4cfff65c7bc63672308e2c83eb1f084a6a18c4c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\geometry\\source-leaf.hmc",
+      "bytes": 327195,
+      "sha256": "61fc8c55ddd3ba0c76f3ff3fce6c1e56663f5c7c310c87b0e2643ad356e91c7f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\native-harmonic-fit\\source-leaf.hmc",
+      "bytes": 260143,
+      "sha256": "a6dc94e7f38d4420bd9faa3530db6ab0632f65804c462cd620edd7fef8da9052"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\native-input-controls\\source-leaf.hmc",
+      "bytes": 141886,
+      "sha256": "a469f48b96f07bb678f93768748017ba505eb4f8505ddbba58407eff8f18f25b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\final-index\\native-cuts\\cuts.hmc",
+      "bytes": 436181,
+      "sha256": "b1b523c8598fd6f26bb8c9a5aec80a9b2137766c96b73c35f355ff9aab12e292"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\final-index\\r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.10d",
+      "bytes": 326208,
+      "sha256": "bb3c84ded90cf9dc5c2050935fbbf2876837ea97e51acc3c5a95993f39396dea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\native-harmonic-fit\\export\\harmonic\\bronchial.10d",
+      "bytes": 25024,
+      "sha256": "9f063456ec493477b772477976d7109506d7c093a4989c4c298a174527b54d41"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\native-harmonic-fit\\export\\harmonic\\venous.10d",
+      "bytes": 63616,
+      "sha256": "f91dcfc923cd6d59a0b0c5347da47ed455ecd682811c06edf7d66d3d1a4ab830"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\geometry\\export\\bronchial.10d",
+      "bytes": 19264,
+      "sha256": "58b2fc6d6dfcce34168a5e9959a0d835d44417cbbb8ed7a848777093783865c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\geometry\\export\\composite.10d",
+      "bytes": 73728,
+      "sha256": "afe542317fa5fce8dda24da20e912095f8f54ee0cdcea17f5df03c687b3e0617"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\geometry\\export\\venous.10d",
+      "bytes": 57856,
+      "sha256": "9c321d68369f8bd185c24a5fa57abdb2dcaf1a163b7bbcfc72551540cecc7488"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\field-1\\export\\runtime-qualification-bronchial-lumen.10d",
+      "bytes": 241088,
+      "sha256": "00a7a5eeb6d3b526de866d28a291fe66f94c37577e0cfc0a6df75f9e02c7d9c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\field-1\\export\\controls\\coronal-runtime-lod-gate.10d",
+      "bytes": 14336,
+      "sha256": "b315f2c965e31b81d43e0602492d7c01d0bd091518405acb5fb7e6f1cb472aad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\field-0\\export\\r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.10d",
+      "bytes": 192448,
+      "sha256": "ae879db2bc2b622ee237086009d1a4fc4d55b4f20bbbe5deee075ccda2807a06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\field-0\\export\\controls\\axial-picking-aperture-gate.10d",
+      "bytes": 36224,
+      "sha256": "57c0febfdd870d4cc5db727130d4767654d7180fb676e07c73c0c43a33c465eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\field-0\\export\\controls\\sagittal-streaming-budget-gate.10d",
+      "bytes": 36224,
+      "sha256": "4b585430898db5eae41a93922fcf3e7d2a50f3faf672caacf590e779f134a9bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\strict\\export\\r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.10d",
+      "bytes": 326208,
+      "sha256": "bb3c84ded90cf9dc5c2050935fbbf2876837ea97e51acc3c5a95993f39396dea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\strict\\export\\runtime-qualification-bronchial-lumen.10d",
+      "bytes": 241088,
+      "sha256": "00a7a5eeb6d3b526de866d28a291fe66f94c37577e0cfc0a6df75f9e02c7d9c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\strict\\export\\controls\\axial-picking-aperture-gate.10d",
+      "bytes": 36224,
+      "sha256": "57c0febfdd870d4cc5db727130d4767654d7180fb676e07c73c0c43a33c465eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\strict\\export\\controls\\coronal-runtime-lod-gate.10d",
+      "bytes": 14336,
+      "sha256": "b315f2c965e31b81d43e0602492d7c01d0bd091518405acb5fb7e6f1cb472aad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\strict\\export\\controls\\sagittal-streaming-budget-gate.10d",
+      "bytes": 36224,
+      "sha256": "4b585430898db5eae41a93922fcf3e7d2a50f3faf672caacf590e779f134a9bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\strict\\export\\harmonic\\bronchial.10d",
+      "bytes": 25024,
+      "sha256": "9f063456ec493477b772477976d7109506d7c093a4989c4c298a174527b54d41"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\strict\\export\\harmonic\\venous.10d",
+      "bytes": 63616,
+      "sha256": "f91dcfc923cd6d59a0b0c5347da47ed455ecd682811c06edf7d66d3d1a4ab830"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\strict\\export\\specimens\\bronchial.10d",
+      "bytes": 19264,
+      "sha256": "58b2fc6d6dfcce34168a5e9959a0d835d44417cbbb8ed7a848777093783865c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\strict\\export\\specimens\\venous.10d",
+      "bytes": 57856,
+      "sha256": "9c321d68369f8bd185c24a5fa57abdb2dcaf1a163b7bbcfc72551540cecc7488"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\strict\\export\\element.q42",
+      "bytes": 134282,
+      "sha256": "18b2cc4f2371cf95e677a6b6c4543888cc643383aaa20ac338c0badcdd4a2523"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\strict\\export\\r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.q42",
+      "bytes": 134282,
+      "sha256": "8a62287576f443d384473bd38ddc7ca06fb2aaeb3f7f336df0c9f86fda53cc06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\strict\\export\\qualification\\historical-runtime-index.q42",
+      "bytes": 46659,
+      "sha256": "58a1611b4ef9ffcc3ced66d148695d7f394e359d44c23958ce06856d3541eee1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\supervisor\\independent-native-coronal-runtime-lod-gate.json",
+      "bytes": 533,
+      "sha256": "47f53ef7c3b073cb7f123e349c5f0b20a83504a9118f69e051bad963339788b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\native-a\\field-1\\export\\sections\\coronal-runtime-lod-gate.json",
+      "bytes": 1276,
+      "sha256": "0ac41cefa971b50355d922481812bd6526666933c7dc332216902076e15a09b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\strict\\export\\sections\\coronal-runtime-lod-gate.json",
+      "bytes": 1276,
+      "sha256": "0ac41cefa971b50355d922481812bd6526666933c7dc332216902076e15a09b0"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

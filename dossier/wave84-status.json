@@ -1,0 +1,9 @@
+{
+  "job": "RT-RELEASE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:release:runtime:r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2:r5",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Engineering release qualification with the historical 15-job runtime domain, the 105-job active release index, and the same-frame vascular and bronchial sectioning fixture. The global graph binds 101 complete outer filesets and four native index component sets.",
+  "openScope": "The earlier runtime byte replay and accessibility rehearsal retain their historic resource inputs. The release digest commitments describe the selected release inventory. Live deployment and current 105-job residency remain open. The specimen uses the registered bronchus intermedius profile and a separately authored venous valve sinus in a synthetic comparison chart. Native signed checks are specific to these sections and cut-end routes. CPU mode evaluation tests stored HOLO coefficients. Strict GPU appearance, device performance and aperture guarantees across GPU cutoffs remain open. The 128 MiB ring and 2 GiB aggregate are offline allocator policy tests. Live QualiaPortal host, hardware memory measurements and visitor deployment remain open. Keyboard, label, focus and status semantics are engineering rehearsal evidence. Qualified clinical release, accessibility conformance, assistive technology certification and cross-device acceptance remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5"
+}

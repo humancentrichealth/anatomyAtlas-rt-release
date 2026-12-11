@@ -1,0 +1,1030 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "job": "RT-RELEASE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:release:runtime:r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2:r5",
+  "producer": "w84-p3-rt-release-visitor-envelope",
+  "candidateRun": "canonical",
+  "geometryAttempt": "native-a",
+  "hmc": "C:\\github\\synth\\production\\anatomy-wave84\\rt-release-visitor-envelope-r5\\canonical\\r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.hmc",
+  "candidateMember": "outputs/r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.10d",
+  "fieldMember": "outputs/r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.sdfb",
+  "meshTriangleCount": 7808,
+  "reopenMatch": true,
+  "sections": [
+    {
+      "sectionKey": "coronal-runtime-lod-gate",
+      "plane_abcd": [
+        0,
+        0,
+        1,
+        -0.01205
+      ],
+      "lumenIri": "urn:qualia:anatomy:medical-atlas:release:runtime:r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2:r5#runtime-qualification-bronchial-lumen",
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/runtime-qualification-bronchial-lumen.10d",
+        "sha256": "00a7a5eeb6d3b526de866d28a291fe66f94c37577e0cfc0a6df75f9e02c7d9c8",
+        "bytes": 241088
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/sections/coronal-runtime-lod-gate.json",
+        "sha256": "0ac41cefa971b50355d922481812bd6526666933c7dc332216902076e15a09b0",
+        "bytes": 1276
+      },
+      "lumen_triangles": 4606,
+      "wall_triangles": 2622,
+      "nativeContour": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 2,
+        "cavities": [
+          {
+            "centroidM": [
+              -0.020533413927210004,
+              0.0003270647881316092,
+              0.01205
+            ],
+            "areaMm2": 112.64623076170001,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 112.64623076170001
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.020532111739290922,
+              0.0003264154991080508,
+              0.01205
+            ],
+            "areaMm2": 164.6030161756
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              -0.020533413927210004,
+              0.0003270647881316092,
+              0.01205
+            ],
+            "areaMm2": 112.64623076170001
+          }
+        ],
+        "netTissueAreaMm2": 51.95678541389999
+      },
+      "primaryContour": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 2,
+        "cavities": [
+          {
+            "centroidM": [
+              -0.020533383305190528,
+              0.00032701776908348866,
+              0.01205
+            ],
+            "areaMm2": 112.6470013201,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 112.6470013201
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              -0.02053214842975897,
+              0.0003264101586055118,
+              0.01205
+            ],
+            "areaMm2": 164.60326390525
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              -0.020533383305190528,
+              0.00032701776908348866,
+              0.01205
+            ],
+            "areaMm2": 112.6470013201
+          }
+        ],
+        "netTissueAreaMm2": 51.95626258515
+      },
+      "verifiedGroups": [
+        {
+          "first_index": 106977,
+          "index_count": 13818,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:release:runtime:r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2:r5#runtime-qualification-bronchial-lumen",
+          "semantic_id_hex": "0383ae931be23fbc",
+          "surface_region": 2
+        },
+        {
+          "first_index": 99111,
+          "index_count": 7866,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:release:runtime:r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2:r5#registered-bronchial-tissue",
+          "semantic_id_hex": "00c50eb46c44576a",
+          "surface_region": 1
+        }
+      ],
+      "physicalCentroidTest": {
+        "rawRendererTriangles": 4606,
+        "centroidsInsideNativeContour": 4604,
+        "excludedBoundaryTriangles": 2,
+        "sampledCapComponents": 1,
+        "offTargetComponents": 0,
+        "physicalContourAreaMm2": 112.64623076170001,
+        "signedContourAreaMm2": 112.53004570252953,
+        "signedCapComponents": [
+          {
+            "areaM2": 0.00011253004570252954,
+            "centroidM": [
+              -0.02053273551291894,
+              0.0003275259771489518,
+              0.012049999999999785
+            ],
+            "triangles": 4606
+          }
+        ]
+      }
+    },
+    {
+      "sectionKey": "axial-picking-aperture-gate",
+      "plane_abcd": [
+        0,
+        1,
+        0,
+        0.041
+      ],
+      "lumenIri": "urn:qualia:anatomy:medical-atlas:release:runtime:r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2:r5#runtime-qualification-vascular-lumen",
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.10d",
+        "sha256": "bb3c84ded90cf9dc5c2050935fbbf2876837ea97e51acc3c5a95993f39396dea",
+        "bytes": 326208
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/sections/axial-picking-aperture-gate.json",
+        "sha256": "3a46179ea0925fbc103563de6e48154367379696b6046a15c7657f2754d50d9b",
+        "bytes": 1252
+      },
+      "lumen_triangles": 762,
+      "wall_triangles": 1258,
+      "nativeContour": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 2,
+        "cavities": [
+          {
+            "centroidM": [
+              0.03893058572992294,
+              -0.041,
+              -0.027086566144480205
+            ],
+            "areaMm2": 191.05578043845,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 191.05578043845
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              0.03899984804630051,
+              -0.041,
+              -0.026999835637005448
+            ],
+            "areaMm2": 477.3823275639
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              0.03893058572992294,
+              -0.041,
+              -0.027086566144480205
+            ],
+            "areaMm2": 191.05578043845
+          }
+        ],
+        "netTissueAreaMm2": 286.32654712545
+      },
+      "primaryContour": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 2,
+        "cavities": [
+          {
+            "centroidM": [
+              0.03893058572992294,
+              -0.041,
+              -0.027086566144480205
+            ],
+            "areaMm2": 191.05578043845,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 191.05578043845
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              0.03899984804630051,
+              -0.041,
+              -0.026999835637005448
+            ],
+            "areaMm2": 477.3823275639
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              0.03893058572992294,
+              -0.041,
+              -0.027086566144480205
+            ],
+            "areaMm2": 191.05578043845
+          }
+        ],
+        "netTissueAreaMm2": 286.32654712545
+      },
+      "verifiedGroups": [
+        {
+          "first_index": 37422,
+          "index_count": 2286,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:release:runtime:r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2:r5#runtime-qualification-vascular-lumen",
+          "semantic_id_hex": "0eee0e58cac4ef11",
+          "surface_region": 2
+        },
+        {
+          "first_index": 33648,
+          "index_count": 3774,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:release:runtime:r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2:r5#runtime-test-tissue",
+          "semantic_id_hex": "0a93dfc14400b1d4",
+          "surface_region": 1
+        }
+      ],
+      "physicalCentroidTest": {
+        "rawRendererTriangles": 762,
+        "centroidsInsideNativeContour": 759,
+        "excludedBoundaryTriangles": 3,
+        "sampledCapComponents": 1,
+        "offTargetComponents": 0,
+        "physicalContourAreaMm2": 191.05578043845,
+        "signedContourAreaMm2": 189.95072252076875,
+        "signedCapComponents": [
+          {
+            "areaM2": 0.00018995072252076876,
+            "centroidM": [
+              0.03893242346047632,
+              -0.04100000000000049,
+              -0.027086312654854245
+            ],
+            "triangles": 762
+          }
+        ]
+      }
+    },
+    {
+      "sectionKey": "sagittal-streaming-budget-gate",
+      "plane_abcd": [
+        1,
+        0,
+        0,
+        -0.039
+      ],
+      "lumenIri": "urn:qualia:anatomy:medical-atlas:release:runtime:r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2:r5#runtime-qualification-vascular-lumen",
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.10d",
+        "sha256": "bb3c84ded90cf9dc5c2050935fbbf2876837ea97e51acc3c5a95993f39396dea",
+        "bytes": 326208
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/sections/sagittal-streaming-budget-gate.json",
+        "sha256": "5f26eb890c7b2ff1633e87cf16b8067755874ed3d5e1906a7dbe54162e6c9c27",
+        "bytes": 1254
+      },
+      "lumen_triangles": 814,
+      "wall_triangles": 1410,
+      "nativeContour": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 2,
+        "cavities": [
+          {
+            "centroidM": [
+              0.039,
+              -0.04106599150482457,
+              -0.02709139600150973
+            ],
+            "areaMm2": 171.8597670759,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 171.8597670759
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              0.039,
+              -0.041000835781230364,
+              -0.027000135059035823
+            ],
+            "areaMm2": 435.14806624465
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              0.039,
+              -0.04106599150482457,
+              -0.02709139600150973
+            ],
+            "areaMm2": 171.8597670759
+          }
+        ],
+        "netTissueAreaMm2": 263.28829916875
+      },
+      "primaryContour": {
+        "openVertices": 0,
+        "wallAndCavityContourCount": 2,
+        "cavities": [
+          {
+            "centroidM": [
+              0.039,
+              -0.04106599150482457,
+              -0.02709139600150973
+            ],
+            "areaMm2": 171.8597670759,
+            "excludedTissueIslandsMm2": [],
+            "netLumenAreaMm2": 171.8597670759
+          }
+        ],
+        "contoursWithNesting": [
+          {
+            "depth": 0,
+            "centroidM": [
+              0.039,
+              -0.041000835781230364,
+              -0.027000135059035823
+            ],
+            "areaMm2": 435.14806624465
+          },
+          {
+            "depth": 1,
+            "centroidM": [
+              0.039,
+              -0.04106599150482457,
+              -0.02709139600150973
+            ],
+            "areaMm2": 171.8597670759
+          }
+        ],
+        "netTissueAreaMm2": 263.28829916875
+      },
+      "verifiedGroups": [
+        {
+          "first_index": 57432,
+          "index_count": 2442,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:release:runtime:r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2:r5#runtime-qualification-vascular-lumen",
+          "semantic_id_hex": "0eee0e58cac4ef11",
+          "surface_region": 2
+        },
+        {
+          "first_index": 53202,
+          "index_count": 4230,
+          "instance_slot": 0,
+          "iri": "urn:qualia:anatomy:medical-atlas:release:runtime:r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2:r5#runtime-test-tissue",
+          "semantic_id_hex": "0a93dfc14400b1d4",
+          "surface_region": 1
+        }
+      ],
+      "physicalCentroidTest": {
+        "rawRendererTriangles": 814,
+        "centroidsInsideNativeContour": 802,
+        "excludedBoundaryTriangles": 12,
+        "sampledCapComponents": 1,
+        "offTargetComponents": 0,
+        "physicalContourAreaMm2": 171.8597670759,
+        "signedContourAreaMm2": 171.61546075431988,
+        "signedCapComponents": [
+          {
+            "areaM2": 0.00017161546075431989,
+            "centroidM": [
+              0.03900000000000059,
+              -0.04105636104369715,
+              -0.027080502629600985
+            ],
+            "triangles": 814
+          }
+        ]
+      }
+    }
+  ],
+  "scope": "Engineering release qualification with the historical 15-job runtime domain, the 105-job active release index, and the same-frame vascular and bronchial sectioning fixture. The global graph binds 101 complete outer filesets and four native index component sets.",
+  "openScope": [
+    "The Wave 69 runtime byte replay and accessibility rehearsal retain their historic resource inputs. The Wave 84 global digest commitments describe the selected release inventory. Live deployment and current 105-job residency remain open.",
+    "The specimen uses the registered bronchus intermedius profile and a separately authored venous valve sinus in a synthetic comparison chart. Native signed checks are specific to these sections and cut-end routes.",
+    "CPU mode evaluation tests stored HOLO coefficients. Strict GPU appearance, device performance and aperture guarantees across GPU cutoffs remain open.",
+    "The 128 MiB ring and 2 GiB aggregate are offline allocator policy tests. Live QualiaPortal host, hardware memory measurements and visitor deployment remain open.",
+    "Keyboard, label, focus and status semantics are engineering rehearsal evidence. Qualified clinical release, accessibility conformance, assistive technology certification and cross-device acceptance remain open."
+  ],
+  "nativeHistoricalJobs": 15,
+  "verifiedActiveIdentityCount": 105,
+  "budgetQualification": {
+    "actualDistinctHistoricalBundles": 12,
+    "maximumActualNativeRingBytes": 1798144,
+    "aggregateActualAllocationBytes": 198643430,
+    "maximumNativeRingBytes": 134217728,
+    "maximumAggregateBytes": 2147483648,
+    "verifiedNegativeControls": {
+      "ringOneByteOverRejected": true,
+      "aggregateOneByteOverRejected": true,
+      "tamperedNativeLeafRejectedByDigest": true,
+      "allocationConflictRejected": true
+    }
+  },
+  "nativeHarmonicCutoffs": [
+    0,
+    2,
+    4,
+    8,
+    12
+  ],
+  "keyboardSequenceLength": 8,
+  "observations": [
+    "Native model, SHACL and both canonical Q42s passed. The exact 105-job release identity and digest graph agrees with native CBLD. The domain retains 15 historically indexed runtime jobs.",
+    "The same-chart registered bronchial source isolates its real coronal air lumen; the two orthogonal venous views bind to the final rigged primary leaf.",
+    "The native graph witnesses follow open and physically distinct vascular and bronchial passageways to the specimen cut ends.",
+    "All three native views and supporting isolated sections were inspected. Actual archive member bytes, order-sensitive native HOLO coefficients and native hardware-action dispatch were exercised."
+  ],
+  "artifacts": [
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-84-dispatch/RT-RELEASE-dag-input.json",
+      "sha256": "23dec3b36c9010a3f0a206fb8c5072e4709896dc3d1966b60a9ae5e2a6a907c8",
+      "bytes": 216914
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/element.q42",
+      "sha256": "18b2cc4f2371cf95e677a6b6c4543888cc643383aaa20ac338c0badcdd4a2523",
+      "bytes": 134282
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/authoring/field-0.vibe",
+      "sha256": "bb84e9bfa2e0612de73a53ba89f12fb886c48aa16b0983910a30d318dba8831d",
+      "bytes": 155513
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/authoring/field-1.vibe",
+      "sha256": "5062df30717a20796c122582d8ebef2e6345a7a7b64c6ea73dde8c2bd32d36e0",
+      "bytes": 19392
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/authoring/final-index-cuts.vibe",
+      "sha256": "0b464dc514e51160bbe5faf0c732f09199aaa2262074d105732c411721c1a020",
+      "bytes": 630
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/authoring/geometry.vibe",
+      "sha256": "72dbee1b7d1aace070de6c4e9ebd763e2086cd20478e01a7411dea9cb070aa56",
+      "bytes": 152019
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/authoring/historical-bronchial-profile.vibe",
+      "sha256": "8203b0f67aff709e6983ff63a6fd22f865a3d193b4159ff74de06fd25af6d99e",
+      "bytes": 19279
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/authoring/native-harmonic-fit.vibe",
+      "sha256": "f9a251c2ff5752fbfdedeab613f919b48de5c890318c1817285415530054556c",
+      "bytes": 151134
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/authoring/native-input-controls.vibe",
+      "sha256": "2d0189649b5dfbed7041d7a952c41d4fb21ff820be500a6ffa826d974f5adf3e",
+      "bytes": 4321
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/controls/axial-picking-aperture-gate.10d",
+      "sha256": "57c0febfdd870d4cc5db727130d4767654d7180fb676e07c73c0c43a33c465eb",
+      "bytes": 36224
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/controls/coronal-runtime-lod-gate.10d",
+      "sha256": "b315f2c965e31b81d43e0602492d7c01d0bd091518405acb5fb7e6f1cb472aad",
+      "bytes": 14336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/controls/sagittal-streaming-budget-gate.10d",
+      "sha256": "4b585430898db5eae41a93922fcf3e7d2a50f3faf672caacf590e779f134a9bd",
+      "bytes": 36224
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/element.n3",
+      "sha256": "a561c156712595863f4bcaa960556fee04eada409b627e101150014c859975ed",
+      "bytes": 281683
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/element.q42",
+      "sha256": "18b2cc4f2371cf95e677a6b6c4543888cc643383aaa20ac338c0badcdd4a2523",
+      "bytes": 134282
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/element.shacl.ttl",
+      "sha256": "3d01779b863dd57a5ca0a4c4a7b17d8f00681300f687efb67a0670e527cc3788",
+      "bytes": 877
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/element.shex",
+      "sha256": "b22583bfad5f2ff73fd2ff258429f43e8df85a28b6bff2e878979fc2bda6e77d",
+      "bytes": 206
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/harmonic/bronchial.10d",
+      "sha256": "9f063456ec493477b772477976d7109506d7c093a4989c4c298a174527b54d41",
+      "bytes": 25024
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/harmonic/venous.10d",
+      "sha256": "f91dcfc923cd6d59a0b0c5347da47ed455ecd682811c06edf7d66d3d1a4ab830",
+      "bytes": 63616
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/diegetic-consumed_by_id.txt",
+      "sha256": "97f8604995ad07db015afc7562879352418656c9caf5cb96c4e3ac5806b16c4f",
+      "bytes": 24
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/diegetic-dispatched_action.txt",
+      "sha256": "92f5f9706d52f6271f5aa98f60e6ed4b33b47348c86498fe4cca621ea1197c24",
+      "bytes": 19
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/diegetic-propagates.txt",
+      "sha256": "8a798890fe93817163b10b5f7bd2ca4d25d84c52739a645a889c173eee7d9d3d",
+      "bytes": 3
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/enter-consumed_by_id.txt",
+      "sha256": "fb16c3e4a9960f33af7f9a1f47d2db449496aa3f8168e95e9e5521717c02c0ba",
+      "bytes": 26
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/enter-dispatched_action.txt",
+      "sha256": "6c8056b8a898c03bef8c7d81054a6b70717fa8db4e8620d82b9a0542e9b905d4",
+      "bytes": 21
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/enter-propagates.txt",
+      "sha256": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+      "bytes": 2
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/escape-consumed_by_id.txt",
+      "sha256": "97d61e87543a0e2f181a2b5f39ccbaf79da7c32aa23d16f0ba0d3b6889a39ae5",
+      "bytes": 23
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/escape-dispatched_action.txt",
+      "sha256": "037c968467aa3fd7c059c7d0b57e3460aa332f30db816efcd98943724a1d8db0",
+      "bytes": 6
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/escape-propagates.txt",
+      "sha256": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+      "bytes": 2
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/gamepad-consumed_by_id.txt",
+      "sha256": "fb16c3e4a9960f33af7f9a1f47d2db449496aa3f8168e95e9e5521717c02c0ba",
+      "bytes": 26
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/gamepad-dispatched_action.txt",
+      "sha256": "369ce15c9259909ccdf89cdc0b854f4b12d007e236a0ed70b1becbc31f3fb949",
+      "bytes": 14
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/gamepad-propagates.txt",
+      "sha256": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+      "bytes": 2
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/hud-stop-consumed_by_id.txt",
+      "sha256": "168a222c30d05a299fac88a3dcf9dc89373826c9a3e8e9975d901f3266d5821f",
+      "bytes": 15
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/hud-stop-dispatched_action.txt",
+      "sha256": "7488752e41d6f1964bcbcc4503d3b095c7ffd948c34b52a99b40d941c2094570",
+      "bytes": 37
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/hud-stop-propagates.txt",
+      "sha256": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+      "bytes": 2
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/shift-tab-consumed_by_id.txt",
+      "sha256": "fb16c3e4a9960f33af7f9a1f47d2db449496aa3f8168e95e9e5521717c02c0ba",
+      "bytes": 26
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/shift-tab-dispatched_action.txt",
+      "sha256": "541b7a1c3628141970f9853b2e7cce8c7d46aed55472d640cc380962ffe0a296",
+      "bytes": 18
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/shift-tab-propagates.txt",
+      "sha256": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+      "bytes": 2
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/space-consumed_by_id.txt",
+      "sha256": "fb16c3e4a9960f33af7f9a1f47d2db449496aa3f8168e95e9e5521717c02c0ba",
+      "bytes": 26
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/space-dispatched_action.txt",
+      "sha256": "6c8056b8a898c03bef8c7d81054a6b70717fa8db4e8620d82b9a0542e9b905d4",
+      "bytes": 21
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/space-propagates.txt",
+      "sha256": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+      "bytes": 2
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/tab-consumed_by_id.txt",
+      "sha256": "fb16c3e4a9960f33af7f9a1f47d2db449496aa3f8168e95e9e5521717c02c0ba",
+      "bytes": 26
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/tab-dispatched_action.txt",
+      "sha256": "e0036a6e3aa668c0875dfcb1768f657877442b68752665ccd49ff667cdff4cb4",
+      "bytes": 14
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/tab-propagates.txt",
+      "sha256": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+      "bytes": 2
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/toggle-consumed_by_id.txt",
+      "sha256": "fb16c3e4a9960f33af7f9a1f47d2db449496aa3f8168e95e9e5521717c02c0ba",
+      "bytes": 26
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/toggle-dispatched_action.txt",
+      "sha256": "960c0fbd157deb126feb56064232e1d87573b3b7cc9ac7c180a7f8ccac02cb0a",
+      "bytes": 23
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/input/toggle-propagates.txt",
+      "sha256": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+      "bytes": 2
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/manifest.q42.yaml",
+      "sha256": "ae9d9f8481a577a04dd3e8a4193c7f5365d0b9df78b8e08b0c88a19173757dd1",
+      "bytes": 1211
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/partonomy-rules.n3",
+      "sha256": "3a3ffa7019f625d82dfd136386b1481b35f3b4ab82c110811b9b756434d8c878",
+      "bytes": 385
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/qualification/author.py",
+      "sha256": "977b29df23b43b72ff471606c9320ea47b8901c49693aece7db289af7923e1a3",
+      "bytes": 6680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/qualification/complete.py",
+      "sha256": "9cb38c68886a1cd91afb6705c0dc12013273f401b403462d5a7011a575cd667b",
+      "bytes": 10838
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/qualification/dag-input.json",
+      "sha256": "23dec3b36c9010a3f0a206fb8c5072e4709896dc3d1966b60a9ae5e2a6a907c8",
+      "bytes": 216914
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/qualification/historical-budget.json",
+      "sha256": "a982da8fe73cc3f369cd4452f1e500ee9ffd787d62bf182db1e3a98fe87cc6de",
+      "bytes": 38534
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/qualification/historical-runtime-index.n3",
+      "sha256": "bd7bcab4546b10d7f7f3b18fd7260bbad90a0f0e8962d0d305bddf034ee20f4c",
+      "bytes": 71078
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/qualification/historical-runtime-index.q42",
+      "sha256": "58a1611b4ef9ffcc3ced66d148695d7f394e359d44c23958ce06856d3541eee1",
+      "bytes": 46659
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/qualification/index-commitment-proof.json",
+      "sha256": "87d5a59a4ad1c0eb692cbbaf5d133d41e63b857782aa182bb6c51a7675c5dd6a",
+      "bytes": 1144
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/qualification/index_commit.py",
+      "sha256": "d01befb450cff1a929a024f357adf8b886816f0e8293e0eff22084b7c34d6021",
+      "bytes": 3918
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/qualification/lod.py",
+      "sha256": "302d4d094d0f1729164eafa567be5d74dbef7626d146e195045bfb3f66676847",
+      "bytes": 3500
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/qualification/native-input.json",
+      "sha256": "f42b584d4eb8721e9f843d9b4a92127692a43507ac18d146bd0982e74df88ee3",
+      "bytes": 2983
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/qualification/native_cap_audit.py",
+      "sha256": "a4ea743719c57b42ddeb833a0cf4a70f9ba4799d60243457cb6e3995fd34af26",
+      "bytes": 12329
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/qualification/precommit.py",
+      "sha256": "3b66a8c67208e78de38fa6604bb8a5e4162d4aace6ac1d43b7f1a6f0eeb933f6",
+      "bytes": 1461
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/qualification/qualification.py",
+      "sha256": "dba0878439f83260f62cdf9b9165e8d122a541d02fdba27ca1bb8547e8811f68",
+      "bytes": 8110
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/qualification/semantics.py",
+      "sha256": "d95d64b2718f052d31b76ac413b3a39d433834e4ac9d021f8d4b4999056cce7c",
+      "bytes": 10073
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/qualification/visitor.py",
+      "sha256": "1b5f2c4f7dfb934e91e48c5f9418fc833b25aad1a97197d163ade22394711add",
+      "bytes": 8686
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.10d",
+      "sha256": "bb3c84ded90cf9dc5c2050935fbbf2876837ea97e51acc3c5a95993f39396dea",
+      "bytes": 326208
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.q42",
+      "sha256": "8a62287576f443d384473bd38ddc7ca06fb2aaeb3f7f336df0c9f86fda53cc06",
+      "bytes": 134282
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.sdfb",
+      "sha256": "e8cc26aaf03d1efdc5ae0bbdf10eb7fac3114464381bfac75c2a9fc160239c74",
+      "bytes": 115264
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/rights/authorship.n3",
+      "sha256": "459335428e880035841f2ab485f8a131e6434d92ab562fdb387eb33b3d316ed6",
+      "bytes": 1201
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/runtime-qualification-bronchial-lumen.10d",
+      "sha256": "00a7a5eeb6d3b526de866d28a291fe66f94c37577e0cfc0a6df75f9e02c7d9c8",
+      "bytes": 241088
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/runtime-qualification-bronchial-lumen.sdfb",
+      "sha256": "1f811736480d43944604f79efb4c80ca25f942d9ce8f4d38772ad7cafbf4beaa",
+      "bytes": 221248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/sections/axial-picking-aperture-gate.json",
+      "sha256": "3a46179ea0925fbc103563de6e48154367379696b6046a15c7657f2754d50d9b",
+      "bytes": 1252
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/sections/coronal-runtime-lod-gate.json",
+      "sha256": "0ac41cefa971b50355d922481812bd6526666933c7dc332216902076e15a09b0",
+      "bytes": 1276
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/sections/sagittal-streaming-budget-gate.json",
+      "sha256": "5f26eb890c7b2ff1633e87cf16b8067755874ed3d5e1906a7dbe54162e6c9c27",
+      "bytes": 1254
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/semantic-parity.json",
+      "sha256": "5a7745fc98e5c46bbf3b1a329a0adf5249725b5465bd103780918959ca91c452",
+      "bytes": 67804
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/source-register.json",
+      "sha256": "0fcf9ca3462d1a0fb57430a8773a69c45f15128dd9dfa4db52d53aeca9ae9d71",
+      "bytes": 5698
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/species.md",
+      "sha256": "87fcc7600c68261e4e2f53dbeecf227e54e1962f33d77714633147f920dc6baa",
+      "bytes": 1390
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/specimens/bronchial.10d",
+      "sha256": "58b2fc6d6dfcce34168a5e9959a0d835d44417cbbb8ed7a848777093783865c8",
+      "bytes": 19264
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/export/specimens/venous.10d",
+      "sha256": "9c321d68369f8bd185c24a5fa57abdb2dcaf1a163b7bbcfc72551540cecc7488",
+      "bytes": 57856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/geometry-qualification.json",
+      "sha256": "c84086fd43554d242096553db40bd6fff7a8f4df08a9f14469f702fd9d9588e9",
+      "bytes": 27176
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/hmc-member-evidence.json",
+      "sha256": "3d17500051d8a879d0d0396eb2516cf6decd01dad9d40af92bb9ec6c624d1571",
+      "bytes": 8773
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/lod-qualification.json",
+      "sha256": "d6aab50a45c28707e1f88660d36ea6f80d0822f514ff50096544eeb70eb931cb",
+      "bytes": 5263
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/model-validation.json",
+      "sha256": "56190320ebe248e7e5b5cfde56ff76a90817c2a33e82e6f9d08a49399262af86",
+      "bytes": 7687
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/parameter-ledger.json",
+      "sha256": "1e1cde62c864aa8ad56426e38924f747e991f8dc5ca5ef39e8e34fd0712813f8",
+      "bytes": 3577
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/preview/front-view-assumed.png",
+      "sha256": "2c910713c74e60ab12178ab0c6c960561a93291b1edd4f791c0832f0f5006839",
+      "bytes": 226086
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/preview/review-receipt.json",
+      "sha256": "85e47f26d327b4d5f676c093633172b1c34ef231c838fd5bc714bc7003ecc563",
+      "bytes": 4009
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/preview/side-view-assumed.png",
+      "sha256": "aab6717e4ac42e26a1a4c4074e3b062c993341f6a1c1770673a8f80bc4155bff",
+      "bytes": 161944
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "83fe0ef97c0a616beebf59d44e2778af269b26500f66a38f0552d6a1b52dfc79",
+      "bytes": 218995
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/qualified-runtime-bytes/inventory-and-budget.json",
+      "sha256": "7832ae8a45e309c9749ba698efbae9ccd1b1a75d80b58da4360161472a4d65e4",
+      "bytes": 38534
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.hmc",
+      "sha256": "1b417fa43a03f71453a4abb0154973e59599cc6045c63d7c28abb454f875efef",
+      "bytes": 6152347
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.q42",
+      "sha256": "8a62287576f443d384473bd38ddc7ca06fb2aaeb3f7f336df0c9f86fda53cc06",
+      "bytes": 134282
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/repack.vibe",
+      "sha256": "913e1c771bdd0bf9e15ccc88cc635b97ecbfc45355ed94464a93337c62070b93",
+      "bytes": 5443
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/semantic-parity.json",
+      "sha256": "5a7745fc98e5c46bbf3b1a329a0adf5249725b5465bd103780918959ca91c452",
+      "bytes": 67804
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/source-register.json",
+      "sha256": "0fcf9ca3462d1a0fb57430a8773a69c45f15128dd9dfa4db52d53aeca9ae9d71",
+      "bytes": 5698
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/source.vibe",
+      "sha256": "bb84e9bfa2e0612de73a53ba89f12fb886c48aa16b0983910a30d318dba8831d",
+      "bytes": 155513
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/strict/r07-visitor-runtime-sectioning-lod-streaming-budget-and-accessibility-qualification-envelope-skl2.hmc",
+      "sha256": "1b417fa43a03f71453a4abb0154973e59599cc6045c63d7c28abb454f875efef",
+      "bytes": 6152347
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/supplementary/axial-picking-aperture-gate/front-view-assumed.png",
+      "sha256": "99eebef352155a8ee0207f3b3648cdb65a95c5491af5d218a1dea506596c188d",
+      "bytes": 273479
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/supplementary/axial-picking-aperture-gate/review-receipt.json",
+      "sha256": "acc53128fdc5c227d753c80625f1318a78eb8587cea819644052c02ddd7cb6b8",
+      "bytes": 3768
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/supplementary/axial-picking-aperture-gate/side-view-assumed.png",
+      "sha256": "f35f720e918b5d259af187a24933ca02b03654c10d23658cbe5af97a058a7015",
+      "bytes": 112104
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/supplementary/axial-picking-aperture-gate/three-quarter-view-assumed.png",
+      "sha256": "0799790354d36c691f695bb103ada0cac8208b56a8598b51c85200b182ee33eb",
+      "bytes": 209324
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/supplementary/coronal-runtime-lod-gate/front-view-assumed.png",
+      "sha256": "aa9f9de4be9708b0918f7ab7bbf3dc85ad91c59fd93c1363cc999e5b0b2ac863",
+      "bytes": 161297
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/supplementary/coronal-runtime-lod-gate/review-receipt.json",
+      "sha256": "56c1d096bbe6503848f0a34b1a3754f2a4a8551c7d411a30f7c0ba60fbf05dbc",
+      "bytes": 3776
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/supplementary/coronal-runtime-lod-gate/side-view-assumed.png",
+      "sha256": "37f158e8b1726448a37d59e03a11fe9591719314e25b63c932936e0ad78525c2",
+      "bytes": 175740
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/supplementary/coronal-runtime-lod-gate/three-quarter-view-assumed.png",
+      "sha256": "db3f0e264c7a0059daf87345b84bfda6f346cad43abc50720fec53632448805b",
+      "bytes": 201905
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/supplementary/sagittal-streaming-budget-gate/front-view-assumed.png",
+      "sha256": "736e3a7591dbbfb864ea5342872af24c2fea6e4b4c6deab9cd2abb2c51e20db0",
+      "bytes": 288465
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/supplementary/sagittal-streaming-budget-gate/review-receipt.json",
+      "sha256": "2774819bd847201dfed245659ff27ba03779a93927108cae5f7f66fe42237958",
+      "bytes": 3771
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/supplementary/sagittal-streaming-budget-gate/side-view-assumed.png",
+      "sha256": "0c5435c0717a4f348e81bf4bbfc09d501800862ef4d423b0e1b9cf87adf2a832",
+      "bytes": 202204
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/supplementary/sagittal-streaming-budget-gate/three-quarter-view-assumed.png",
+      "sha256": "723d2a953e9e4c71102ef27e409c6a1ff3b297e84e7a83856d88fd890df0d375",
+      "bytes": 290140
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/verify-native.json",
+      "sha256": "99a2994c82e005eba69b947080ce67e5929187562a527076095db7ab9158935b",
+      "bytes": 4692
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/visitor-accessibility-qualification.json",
+      "sha256": "48d1f3356a3d5a46af0f6d523d3076fbbacbc67c2430e707f8b94522c20e17e6",
+      "bytes": 7507
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/canonical/visitor-controls.html",
+      "sha256": "fa875124367a9094f97deca9f511fbdd3065927b712c4f621d3fc12331b3ee10",
+      "bytes": 2232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/handoff.py",
+      "sha256": "c4d00c1551e8eb2d01c6c4593eff1a48d663dddc7e5b3e2d3c34b35a755c3a9d",
+      "bytes": 5076
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/native-a/final-index/index-commitment-proof.json",
+      "sha256": "87d5a59a4ad1c0eb692cbbaf5d133d41e63b857782aa182bb6c51a7675c5dd6a",
+      "bytes": 1144
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/native-component-precommit.json",
+      "sha256": "67f7d90473df9387da7e108d9e7d873e50d4a8e72ee76b0d7be49762171bc0ab",
+      "bytes": 1411
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/qualification/inventory-and-budget.json",
+      "sha256": "a982da8fe73cc3f369cd4452f1e500ee9ffd787d62bf182db1e3a98fe87cc6de",
+      "bytes": 38534
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/qualification/native-input-v2.json",
+      "sha256": "f42b584d4eb8721e9f843d9b4a92127692a43507ac18d146bd0982e74df88ee3",
+      "bytes": 2983
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave84/rt-release-visitor-envelope-r5/selection.json",
+      "sha256": "95d25805020a6496cac7fb2f7ae0132d4ac6e4fabbc342e6c01fac579031fa80",
+      "bytes": 8450
+    }
+  ]
+}

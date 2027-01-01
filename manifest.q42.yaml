@@ -71,3 +71,13 @@ pathology_dyad_cue_binding:
   emf_slice_preview: "previews/rt-release-emf-slice.png"
   supports_user_pathology_inputs: true
   sanctuary_custody_only: true
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:996543df90a30299e9753e4e4ea580b63ab2e0930d6f345fd958a2ab286acd3c"
+  pre_upgrade_sha256: "996543df90a30299e9753e4e4ea580b63ab2e0930d6f345fd958a2ab286acd3c"
